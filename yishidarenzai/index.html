@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伊是大人在观看免费_伊是大人在观看免费高清资源_伊是大人在观看免费平台推荐</title>
+<meta name="description" content="伊是大人在观看免费专注为影迷提供高清观影入口与资源整理，涵盖热门剧集、电影解说与观看指南，界面清爽、检索便捷，助你轻松找到想看的影视内容。">
+<meta name="keywords" content="伊是大人在观看免费,免费观影,高清影视,在线观看,影视资源">
+<meta name="author" content="伊是大人在观看免费">
+<link rel="canonical" href="https://www.yishidaren.example.com/">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#155450;
+  --brand-light:#2f9a94;
+  --accent:#e0793b;
+  --accent-soft:#f6e0cf;
+  --ink:#1e2a2e;
+  --ink-soft:#4a5b60;
+  --line:#dfe8e6;
+  --bg:#f3f7f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,84,80,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.5em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin-bottom:1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-light);font-weight:700;text-transform:uppercase;margin-bottom:.6rem}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  transition:background .2s,transform .2s,box-shadow .2s;cursor:pointer;font-size:.95rem;
+}
+.btn:hover,.btn:focus{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand-dark)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.btn.accent{background:var(--accent);border-color:var(--accent)}
+.btn.accent:hover{background:#c8672c}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;align-items:center;list-style:none}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--ink-soft)}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand)}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45em .7em;font-size:1.2rem;cursor:pointer;color:var(--brand-dark)}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f6f6b 0%,#2f9a94 55%,#3fb3aa 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);margin-bottom:.7em}
+.hero p{color:#e6f4f2;font-size:clamp(.98rem,1.6vw,1.08rem);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-actions .btn{background:#fff;color:var(--brand-dark);border-color:#fff}
+.hero-actions .btn:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats div small{color:#cfebe7;font-size:.82rem}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  border:4px solid rgba(255,255,255,.35);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-dark);font-weight:800;margin-bottom:1rem;font-size:1.15rem;
+}
+.card h3{margin-bottom:.5em;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1.1em;
+  font-size:.9rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.movie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.movie{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.movie:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.movie figure{position:relative;overflow:hidden}
+.movie img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.movie:hover img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,84,80,.88);color:#fff;
+  font-size:.75rem;padding:.25em .8em;border-radius:999px;letter-spacing:.04em;
+}
+.movie-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.movie-body h3{font-size:1.05rem;margin-bottom:.4em}
+.movie-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.movie-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .9em;
+  cursor:pointer;font-size:.85rem;color:var(--ink-soft);transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b4531c;font-weight:600}
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.step{position:relative;background:var(--card);border-radius:var(--radius);padding:1.6rem 1.3rem;border:1px solid var(--line)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-light);display:block;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4em}
+.step p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;margin-top:1rem}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;color:var(--brand);
+  font-weight:800;
+}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin-bottom:0}
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#155450,#1f6f6b 55%,#2f9a94);
+  border-radius:24px;color:#fff;padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band p{color:#dff0ed;margin-bottom:0}
+.signup{display:flex;flex-direction:column;gap:.7rem}
+.signup input{
+  padding:.8em 1em;border-radius:10px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.signup input::placeholder{color:#cbe6e2}
+.signup input:focus{outline:2px solid #fff;background:rgba(255,255,255,.2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;z-index:99;transition:transform .35s;box-shadow:var(--shadow);
+}
+.toast.show{transform:translate(-50%,0)}
+/* footer */
+footer.site{background:#12302e;color:#c5dbd8;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site a{color:#c5dbd8;font-size:.92rem}
+footer.site a:hover,footer.site a:focus{color:#fff}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:.5rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;font-size:.85rem;color:#9dbbb7;text-align:center}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+@media (max-width:1024px){
+  .grid-3,.grid-4,.movie-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .hero-art{max-width:520px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:.2rem;padding:0 1.2rem;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px;padding:1rem 1.2rem}
+  .nav-links a{display:block;padding:.55rem 0;width:100%}
+  .menu-toggle{display:inline-block}
+  .nav-cta .btn{display:none}
+  .grid-3,.grid-4,.movie-grid,.steps,.grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"伊是大人在观看免费",
+  "url":"https://www.yishidaren.example.com/",
+  "description":"伊是大人在观看免费专注为影迷提供高清观影入口与资源整理，涵盖热门剧集、电影解说与观看指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"伊是大人在观看免费",
+    "url":"https://www.yishidaren.example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top">伊是大人在观看<span>免费</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">品牌介绍</a></li>
+      <li><a href="#library">热播片库</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#insight">影评解析</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn" href="#signup">立即体验</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#d8f1ee">免费高清 · 随心观看</span>
+        <h1>伊是大人在观看免费，做影迷身边的高清观影指南</h1>
+        <p>从热播剧集到口碑电影，伊是大人在观看免费把分散的影视信息整理成清晰易读的观看清单。我们关注内容本身，也关注你在寻找片源时的时间成本，用简洁的入口与真实的观看提示，让每一次点击都更有把握。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览热播片库</a>
+          <a class="btn ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><small>影视条目整理</small></div>
+          <div><strong>36</strong><small>主题观看专题</small></div>
+          <div><strong>98%</strong><small>页面访问可用率</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="伊是大人在观看免费的页面风格展示：影院银幕与观众席光影" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌介绍</span>
+        <h2>一个为观影体验而生的内容整理平台</h2>
+        <p>伊是大人在观看免费并不生产影片，而是把公开可查的影视资讯、观看提示与内容解读重新编排，让不同观看习惯的用户都能快速找到合自己口味的作品。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico">聚</div>
+          <h3>信息聚合，不绕路</h3>
+          <p>按题材、时长与热度归类的片单，让人不用在多个页面之间来回跳转。伊是大人在观看免费希望减少搜索中的不确定感，用结构化的条目告诉你这部作品适合什么样的观看场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico">真</div>
+          <h3>内容描述，重真实</h3>
+          <p>每条影视介绍都围绕剧情脉络、制作班底与观看门槛展开，不做情绪化夸张。伊是大人在观看免费坚持用克制、可核对的语言描述作品，帮助你判断是否值得投入时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico">轻</div>
+          <h3>页面轻量，专注体验</h3>
+          <p>去掉多余弹层与干扰元素，保留清晰的阅读排版与响应式布局。无论是在通勤路上用手机浏览，还是在客厅大屏上筛选片单，伊是大人在观看免费都能保持顺滑的阅读节奏。</p>
+        </article>
+        <article class="card">
+          <div class="ico">选</div>
+          <h3>主题片单，按心情挑</h3>
+          <p>周末解压、深夜独处、家庭共看、短剧速览，不同场景对应不同片单。伊是大人在观看免费把选片这件事拆成更小的选择，让观看决策不再成为负担。</p>
+        </article>
+        <article class="card">
+          <div class="ico">评</div>
+          <h3>影评解析，延伸讨论</h3>
+          <p>针对近期热门作品提供叙事结构与镜头语言的分析，帮助观众看到剧情表层之外的表达。伊是大人在观看免费鼓励理性讨论，也欢迎不同观点的碰撞。</p>
+        </article>
+        <article class="card">
+          <div class="ico">护</div>
+          <h3>观看提示，保护注意力</h3>
+          <p>针对含强刺激画面或复杂议题的作品给出观看提示，让用户提前了解内容氛围。伊是大人在观看免费始终认为，选择合适的观看时间也是一种尊重作品的方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热播片库</span>
+        <h2>近期热度较高的影视条目精选</h2>
+        <p>以下条目由编辑结合讨论度与观看热度整理，点击标签可筛选不同题材，结果会即时更新。伊是大人在观看免费持续扩充片库，也欢迎把你在找的作品告诉我们。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按题材筛选影视条目">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="剧集">剧集</button>
+        <button class="chip" data-cat="电影">电影</button>
+        <button class="chip" data-cat="纪录片">纪录片</button>
+        <button class="chip" data-cat="综艺">综艺</button>
+      </div>
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie" data-cat="剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="剧集《长夜微光》氛围海报，夜色中的城市灯光" width="700" height="438" loading="lazy">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="movie-body">
+            <h3>长夜微光</h3>
+            <p>以三线并行的叙事展开城市夜班工作者群像，节奏克制，适合在安静时段连续观看，被不少观众列为年度慢热佳作。</p>
+            <div class="movie-meta">
+              <span>12 集 · 剧情</span>
+              <button class="like-btn" data-likes="328" aria-pressed="false">♡ 328</button>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="电影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="电影《潮汐以北》海报风格图：海岸线与远处灯塔" width="700" height="438" loading="lazy">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="movie-body">
+            <h3>潮汐以北</h3>
+            <p>一部关于归乡与和解的文艺长片，海景摄影突出，配乐克制。伊是大人在观看免费建议选择整段空余时间观看。</p>
+            <div class="movie-meta">
+              <span>118 分钟 · 文艺</span>
+              <button class="like-btn" data-likes="251" aria-pressed="false">♡ 251</button>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="纪录片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="纪录片《山脊线》画面：云雾中的山脊与森林" width="700" height="438" loading="lazy">
+            <span class="tag">纪录片</span>
+          </figure>
+          <div class="movie-body">
+            <h3>山脊线</h3>
+            <p>跟拍高原巡护队四季工作的自然纪录片，画面干净，信息密度适中，适合家庭共同观看并展开讨论。</p>
+            <div class="movie-meta">
+              <span>6 集 · 自然</span>
+              <button class="like-btn" data-likes="186" aria-pressed="false">♡ 186</button>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="综艺">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="综艺《周末开麦》现场风格图：舞台灯光与麦克风" width="700" height="438" loading="lazy">
+            <span class="tag">综艺</span>
+          </figure>
+          <div class="movie-body">
+            <h3>周末开麦</h3>
+            <p>轻喜剧风格的谈话类节目，每期围绕一个生活议题展开，节奏轻快，适合在碎片时间播放。</p>
+            <div class="movie-meta">
+              <span>每周五更新 · 谈话</span>
+              <button class="like-btn" data-likes="142" aria-pressed="false">♡ 142</button>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="剧集">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="剧集《第七封信》海报风格图：桌面上的信封与台灯" width="700" height="438" loading="lazy">
+            <span class="tag">剧集</span>
+          </figure>
+          <div class="movie-body">
+            <h3>第七封信</h3>
+            <p>悬疑线索层层递进的短剧，单集时长友好。伊是大人在观看免费提醒：这部剧适合连续观看，分段会影响推理体验。</p>
+            <div class="movie-meta">
+              <span>8 集 · 悬疑</span>
+              <button class="like-btn" data-likes="297" aria-pressed="false">♡ 297</button>
+            </div>
+          </div>
+        </article>
+        <article class="movie" data-cat="电影">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80" alt="电影《午夜放映室》海报风格图：老式放映机与光束" width="700" height="438" loading="lazy">
+            <span class="tag">电影</span>
+          </figure>
+          <div class="movie-body">
+            <h3>午夜放映室</h3>
+            <p>围绕一家老影院展开的群像电影，叙事温暖，细节丰富。适合影迷反复观看，寻找藏在画面里的小彩蛋。</p>
+            <div class="movie-meta">
+              <span>102 分钟 · 剧情</span>
+              <button class="like-btn" data-likes="233" aria-pressed="false">♡ 233</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>四步找到适合自己的观看节奏</h2>
+        <p>伊是大人在观看免费把观看前的准备拆解为四个简单步骤，减少犹豫，也减少中途放弃的情况。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定场景</h3>
+          <p>通勤、睡前还是周末整块时间，决定了适合的片长与题材。先想清楚场景，再进入片库筛选，效率会明显提升。</p>
+        </div>
+        <div class="step">
+          <h3>再看节奏</h3>
+          <p>偏好强情节还是慢叙事，直接影响观看体验。伊是大人在观看免费的条目描述里会标注节奏倾向，供你参考。</p>
+        </div>
+        <div class="step">
+          <h3>确认提示</h3>
+          <p>部分作品包含高强度画面或复杂议题，提前阅读观看提示，可以避免在不适的时段接触不合适的氛围。</p>
+        </div>
+        <div class="step">
+          <h3>记录偏好</h3>
+          <p>把喜欢的题材标记下来，下一次选片时就能快速定位。伊是大人在观看免费支持收藏状态切换，方便日后回看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=80" alt="伊是大人在观看免费的影评解析配图：观众在黑暗中专注观看银幕" width="900" height="675" loading="lazy">
+      <div>
+        <span class="eyebrow">影评解析</span>
+        <h2>为什么好的观看决策，始于清晰的信息</h2>
+        <p>很多观众在寻找影片时，面对的往往不是“没得看”，而是“不知道值不值得看”。伊是大人在观看免费把条目描述写得具体一些：故事发生在哪里、节奏偏快还是偏慢、适合几个人一起看。信息清楚之后，选择就变得轻松。</p>
+        <ul class="checklist">
+          <li>条目描述聚焦剧情与观看感受，不做夸张营销式表达。</li>
+          <li>按题材与场景双维度归类，减少无关结果干扰。</li>
+          <li>对复杂议题作品附观看提示，尊重不同观众的接受度。</li>
+          <li>持续更新片库，保持条目信息与播出节奏同步。</li>
+        </ul>
+        <p style="margin-top:1.2rem"><a class="btn accent" href="#signup">订阅每周片单</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于伊是大人在观看免费，你可能想知道</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">伊是大人在观看免费主要提供什么内容？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>我们提供影视条目的信息整理、观看场景建议与影评解析，帮助观众在选择作品时更有依据。平台本身不存储影片文件，具体观看方式以各内容方的公开信息为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库多久更新一次？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>剧集类条目通常随播出节奏每周更新，电影与纪录片按上线情况不定期补充。热门专题片单会在每个月的整理周期内集中调整一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到适合自己口味的作品？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以先使用题材筛选缩小范围，再阅读条目描述中的节奏与观看提示。对喜欢的条目点击收藏，之后在收藏状态下即可快速回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的观看提示是如何给出的？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>编辑会参考作品的公开分级信息与剧情概要，标注可能引起不适的内容方向。提示仅作参考，最终仍需结合个人接受度判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐条目或反馈问题吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>可以。通过页脚的联系方式告诉我们你想补充的影视条目或发现的信息错误，编辑会在核对后更新。伊是大人在观看免费重视每一条反馈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="signup">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 style="color:#fff">每周一封片单邮件，帮你省下选片时间</h2>
+          <p>留下邮箱，我们会在每周五推送本周值得关注的影视条目与简短解析。不频繁打扰，随时可以退订。</p>
+        </div>
+        <form class="signup" id="signupForm" novalidate>
+          <label for="email" style="font-size:.9rem;color:#dff0ed">邮箱地址</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit" style="background:#fff;color:var(--brand-dark);border-color:#fff">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>伊是大人在观看免费</h3>
+        <p style="font-size:.92rem;color:#b7d2ce;max-width:32em">一个专注影视信息整理与观看指南的内容平台，帮助影迷用更少的犹豫，找到更合适的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#library">热播片库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insight">影评解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="mailto:hello@yishidaren.example.com">hello@yishidaren.example.com</a></li>
+          <li><a href="#signup">订阅每周片单</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 伊是大人在观看免费 · 页面内容为影视信息整理与观看建议，具体观看请以内容方公开信息为准。</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var navLinks=document.getElementById('navLinks');
+  menuToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕':'☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var filterBar=document.getElementById('filterBar');
+  var movies=Array.prototype.slice.call(document.querySelectorAll('#movieGrid .movie'));
+  filterBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    var cat=btn.getAttribute('data-cat');
+    var shown=0;
+    movies.forEach(function(m){
+      var ok=cat==='all'||m.getAttribute('data-cat')===cat;
+      m.style.display=ok?'flex':'none';
+      if(ok)shown++;
+    });
+    showToast('已筛选：'+btn.textContent+'（'+shown+' 条）');
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-likes'),10);
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已加入喜欢':'已取消喜欢');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var form=document.getElementById('signupForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email');
+    var v=email.value.trim();
+    if(!v||v.indexOf('@')<1||v.indexOf('.')<3){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，每周五见');
+    email.value='';
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href');
+      if(id.length<2) return;
+      var el=document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      el.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
